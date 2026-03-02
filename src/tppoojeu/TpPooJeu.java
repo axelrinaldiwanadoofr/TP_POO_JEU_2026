@@ -4,6 +4,7 @@
  */
 package tppoojeu;
 
+import javax.swing.JFrame ;
 /**
  *
  * @author axel
@@ -13,8 +14,15 @@ public class TpPooJeu {
     /**
      * @param args the command line arguments
      */
-    public static void main(String[] args) {
-        // TODO code application logic here
+    public static void main(String[] args) 
+    {
+        JFrame frame = new JFrame() ;
+        frame.setSize( 600, 600 );
+        frame.setVisible( true ) ;
+        
+        TerrainDeJeu terrain = new TerrainDeJeu() ;
+        frame.add( terrain ) ;
+        
     }
     
 }
