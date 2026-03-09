@@ -23,6 +23,14 @@ public class TpPooJeu {
         TerrainDeJeu terrain = new TerrainDeJeu() ;
         frame.add( terrain ) ;
         
+        
+        
+        Acteur a = new Acteur( 100.0f, 200.f ) ;      
+        Acteur b = new Acteur( 150.0f, 200.f ) ;
+        
+        a.x = 110.0f ;
+        b.y = 140.0f ;
+        
     }
     
 }

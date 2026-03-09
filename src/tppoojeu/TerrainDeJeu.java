@@ -24,7 +24,7 @@ public class TerrainDeJeu extends JPanel
         super() ; // Appel du constructeur de la classe mère JPanel
         
         // Charge une image de mur
-        mur = TerrainDeJeu.loadImage( "/home/axel/NetBeansProjects/TpPooJeu/images/mur.bmp" ) ;
+        this.mur = TerrainDeJeu.loadImage( "/home/axel/NetBeansProjects/TpPooJeu/images/mur.bmp" ) ;
     }
     
     @Override
@@ -32,6 +32,7 @@ public class TerrainDeJeu extends JPanel
     {
         stylo.drawLine( 10, 10, 200, 300 );
         stylo.drawImage(mur, 100, 100, this) ;
+        stylo.drawImage(mur, 150, 100, this) ;
     }
     
     static public BufferedImage loadImage( String filePath )
